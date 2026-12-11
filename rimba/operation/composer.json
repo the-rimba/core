@@ -1,0 +1,27 @@
+{
+    "name": "rimba/operations-core",
+    "description": "ITIL-inspired Manufacturing Operations Definition, SKMS, and Task Dispatch Engine for Laravel 13 and Filament 5",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^13.0",
+        "illuminate/support": "^13.0",
+        "filament/filament": "^5.0",
+        "spatie/laravel-permission": "^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rimba\\Operation\\": "src/",
+            "Rimba\\Operation\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Rimba\\Operation\\OperationsCoreServiceProvider",
+                "Rimba\\Operation\\OperationsFilamentServiceProvider"
+            ]
+        }
+    }
+}
