@@ -10,6 +10,10 @@ class AssetModel extends Model
 {
     protected $guarded = [];
 
+    protected $casts = [
+        'specs' => 'array',
+    ];
+
     public function assets(): HasMany
     {
         return $this->hasMany(Asset::class);

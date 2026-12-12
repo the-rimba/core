@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "employee_code": "EMP-1001",
+    "name": "Ahmad Faizal bin Razak",
+    "email": "faizal.razak@precisionchip.my",
+    "job_role_id": 1,
+    "hierarchy_scope_id": 7,
+    "shift": "Shift A",
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "employee_code": "EMP-1002",
+    "name": "Lim Wei Jie",
+    "email": "weijie.lim@precisionchip.my",
+    "job_role_id": 1,
+    "hierarchy_scope_id": 7,
+    "shift": "Shift A",
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "employee_code": "EMP-1003",
+    "name": "Kavitha Devi Subramaniam",
+    "email": "kavitha.s@precisionchip.my",
+    "job_role_id": 3,
+    "hierarchy_scope_id": 8,
+    "shift": "Shift A",
+    "is_active": true
+  },
+  {
+    "id": 4,
+    "employee_code": "EMP-1004",
+    "name": "Nurul Aina binti Zulkifli",
+    "email": "aina.zulkifli@precisionchip.my",
+    "job_role_id": 2,
+    "hierarchy_scope_id": 5,
+    "shift": "Shift B",
+    "is_active": true
+  },
+  {
+    "id": 5,
+    "employee_code": "EMP-1005",
+    "name": "Darren Tan Kok Meng",
+    "email": "darren.tan@precisionchip.my",
+    "job_role_id": 4,
+    "hierarchy_scope_id": 4,
+    "shift": "Day",
+    "is_active": true
+  },
+  {
+    "id": 6,
+    "employee_code": "EMP-1006",
+    "name": "Suresh Kumar Nair",
+    "email": "suresh.nair@precisionchip.my",
+    "job_role_id": 5,
+    "hierarchy_scope_id": 2,
+    "shift": "Shift A",
+    "is_active": true
+  }
+]

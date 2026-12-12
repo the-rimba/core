@@ -13,6 +13,12 @@ class HierarchyScope extends Model
         'code',
         'name',
         'level',
+        'timezone',
+        'is_active',
+    ];
+
+    protected $casts = [
+        'is_active' => 'boolean',
     ];
 
     public function parent(): BelongsTo

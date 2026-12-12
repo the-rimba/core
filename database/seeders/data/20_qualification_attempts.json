@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "attempt_code": "ATT-WB204-001",
+    "qualification_test_id": 1,
+    "person_id": 1,
+    "status": "passed",
+    "presented_questions": [
+      {
+        "question_key": "q_wb_1",
+        "points": 2
+      },
+      {
+        "question_key": "q_wb_2",
+        "points": 2
+      },
+      {
+        "question_key": "q_wb_3",
+        "points": 1
+      }
+    ],
+    "submitted_answers": {
+      "q_wb_1": "o1",
+      "q_wb_2": "o1",
+      "q_wb_3": "o1"
+    },
+    "score": 100.0,
+    "is_passed": true,
+    "started_at": "2026-06-15T09:00:00+08:00",
+    "submitted_at": "2026-06-15T09:12:40+08:00"
+  },
+  {
+    "id": 2,
+    "attempt_code": "ATT-WB204-002",
+    "qualification_test_id": 1,
+    "person_id": 2,
+    "status": "failed",
+    "presented_questions": [
+      {
+        "question_key": "q_wb_1",
+        "points": 2
+      },
+      {
+        "question_key": "q_wb_2",
+        "points": 2
+      },
+      {
+        "question_key": "q_wb_3",
+        "points": 1
+      }
+    ],
+    "submitted_answers": {
+      "q_wb_1": "o2",
+      "q_wb_2": "o1",
+      "q_wb_3": "o2"
+    },
+    "score": 40.0,
+    "is_passed": false,
+    "started_at": "2026-12-01T10:05:00+08:00",
+    "submitted_at": "2026-12-01T10:18:10+08:00"
+  },
+  {
+    "id": 3,
+    "attempt_code": "ATT-MLD302-001",
+    "qualification_test_id": 2,
+    "person_id": 4,
+    "status": "passed",
+    "presented_questions": [
+      {
+        "question_key": "q_mld_1",
+        "points": 2
+      },
+      {
+        "question_key": "q_mld_2",
+        "points": 2
+      }
+    ],
+    "submitted_answers": {
+      "q_mld_1": "o1",
+      "q_mld_2": "o1"
+    },
+    "score": 100.0,
+    "is_passed": true,
+    "started_at": "2026-01-05T14:00:00+08:00",
+    "submitted_at": "2026-01-05T14:09:22+08:00"
+  },
+  {
+    "id": 4,
+    "attempt_code": "ATT-XRAY405-001",
+    "qualification_test_id": 3,
+    "person_id": 3,
+    "status": "passed",
+    "presented_questions": [
+      {
+        "question_key": "q_xr_1",
+        "points": 3
+      },
+      {
+        "question_key": "q_xr_2",
+        "points": 2
+      }
+    ],
+    "submitted_answers": {
+      "q_xr_1": "o1",
+      "q_xr_2": "o1"
+    },
+    "score": 100.0,
+    "is_passed": true,
+    "started_at": "2026-09-10T11:20:00+08:00",
+    "submitted_at": "2026-09-10T11:34:05+08:00"
+  }
+]

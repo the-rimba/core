@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "code": "PRD-MCU-QFN64",
+    "name": "32-Bit Automotive Microcontroller QFN-64",
+    "package_type": "QFN-64",
+    "standard_batch_size": 5000,
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "code": "PRD-PMIC-QFN48",
+    "name": "Multi-Rail Power Management IC QFN-48",
+    "package_type": "QFN-48",
+    "standard_batch_size": 8000,
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "code": "PRD-RF-LGA32",
+    "name": "5G Sub-6GHz Front-End Module LGA-32",
+    "package_type": "LGA-32",
+    "standard_batch_size": 4000,
+    "is_active": true
+  }
+]

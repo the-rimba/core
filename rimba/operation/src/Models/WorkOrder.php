@@ -13,6 +13,17 @@ class WorkOrder extends Model
         'process_segment_id',
         'order_number',
         'status',
+        'product_id',
+        'process_id',
+        'target_quantity',
+        'completed_quantity',
+        'scheduled_start',
+        'scheduled_end',
+    ];
+
+    protected $casts = [
+        'scheduled_start' => 'datetime',
+        'scheduled_end' => 'datetime',
     ];
 
     public function hierarchyScope(): BelongsTo

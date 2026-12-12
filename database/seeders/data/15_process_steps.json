@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "process_id": 1,
+    "process_segment_id": 1,
+    "sequence": 10,
+    "name": "300mm Wafer Dicing",
+    "work_instruction_id": 1,
+    "equipment_id": 1
+  },
+  {
+    "id": 2,
+    "process_id": 1,
+    "process_segment_id": 2,
+    "sequence": 20,
+    "name": "Silver Epoxy Die Attach",
+    "work_instruction_id": null,
+    "equipment_id": 2
+  },
+  {
+    "id": 3,
+    "process_id": 1,
+    "process_segment_id": 3,
+    "sequence": 30,
+    "name": "64-Pin Cu Wire Bonding",
+    "work_instruction_id": 2,
+    "equipment_id": 3
+  },
+  {
+    "id": 4,
+    "process_id": 1,
+    "process_segment_id": 4,
+    "sequence": 40,
+    "name": "QFN-64 Transfer Molding",
+    "work_instruction_id": 3,
+    "equipment_id": 5
+  },
+  {
+    "id": 5,
+    "process_id": 1,
+    "process_segment_id": 5,
+    "sequence": 50,
+    "name": "Lot Sample 3D X-Ray Audit",
+    "work_instruction_id": 4,
+    "equipment_id": 6
+  }
+]

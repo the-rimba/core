@@ -1,0 +1,94 @@
+{
+  "qualification_test_results": [
+    {
+      "id": 1,
+      "certificate_code": "CERT-WB204-1001",
+      "qualification_test_id": 1,
+      "qualification_attempt_id": 1,
+      "person_id": 1,
+      "status": "qualified",
+      "score": 100.0,
+      "qualified_at": "2026-06-15T09:12:41+08:00",
+      "expires_at": "2027-06-15T09:12:41+08:00",
+      "verified_by_id": 5,
+      "remarks": "Valid certification for K&S IConn ProCu Plus."
+    },
+    {
+      "id": 2,
+      "certificate_code": "CERT-MLD302-1004",
+      "qualification_test_id": 2,
+      "qualification_attempt_id": 3,
+      "person_id": 4,
+      "status": "qualified",
+      "score": 100.0,
+      "qualified_at": "2026-01-05T14:09:23+08:00",
+      "expires_at": "2027-01-05T14:09:23+08:00",
+      "verified_by_id": 5,
+      "remarks": "Expiring within 30 days — triggers Expiring Soon badge in Competency Matrix."
+    },
+    {
+      "id": 3,
+      "certificate_code": "CERT-XRAY405-1003",
+      "qualification_test_id": 3,
+      "qualification_attempt_id": 4,
+      "person_id": 3,
+      "status": "qualified",
+      "score": 100.0,
+      "qualified_at": "2026-09-10T11:34:06+08:00",
+      "expires_at": "2027-03-09T11:34:06+08:00",
+      "verified_by_id": 5,
+      "remarks": "Certified for Nordson DAGE XD7600NT 3D X-Ray Station #01."
+    },
+    {
+      "id": 4,
+      "certificate_code": "CERT-WB204-1002",
+      "qualification_test_id": 1,
+      "qualification_attempt_id": null,
+      "person_id": 2,
+      "status": "qualified",
+      "score": 85.0,
+      "qualified_at": "2025-11-15T08:00:00+08:00",
+      "expires_at": "2026-11-15T08:00:00+08:00",
+      "verified_by_id": 5,
+      "remarks": "Expired prior to Dec 2026 retake failure — blocks dispatch until re-passed."
+    }
+  ],
+  "person_qualifications": [
+    {
+      "id": 1,
+      "person_id": 1,
+      "qualification_code": "OQ-WB-204",
+      "equipment_id": 3,
+      "status": "active",
+      "certified_at": "2026-06-15T09:12:41+08:00",
+      "expires_at": "2027-06-15T09:12:41+08:00"
+    },
+    {
+      "id": 2,
+      "person_id": 4,
+      "qualification_code": "OQ-MLD-302",
+      "equipment_id": 5,
+      "status": "expiring_soon",
+      "certified_at": "2026-01-05T14:09:23+08:00",
+      "expires_at": "2027-01-05T14:09:23+08:00"
+    },
+    {
+      "id": 3,
+      "person_id": 3,
+      "qualification_code": "OQ-XRAY-405",
+      "equipment_id": 6,
+      "status": "active",
+      "certified_at": "2026-09-10T11:34:06+08:00",
+      "expires_at": "2027-03-09T11:34:06+08:00"
+    },
+    {
+      "id": 4,
+      "person_id": 2,
+      "qualification_code": "OQ-WB-204",
+      "equipment_id": 3,
+      "status": "expired",
+      "certified_at": "2025-11-15T08:00:00+08:00",
+      "expires_at": "2026-11-15T08:00:00+08:00"
+    }
+  ]
+}

@@ -9,6 +9,10 @@ class Product extends Model
 {
     protected $guarded = [];
 
+    protected $casts = [
+        'is_active' => 'boolean',
+    ];
+
     public function processes(): HasMany
     {
         return $this->hasMany(Process::class);

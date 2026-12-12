@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "code": "AM-DISCO-DFD6362",
+    "manufacturer": "DISCO Corporation",
+    "model_number": "DFD6362",
+    "category": "Dicing Saw",
+    "specs": {
+      "spindle_rpm_max": 60000,
+      "wafer_size_mm": 300
+    }
+  },
+  {
+    "id": 2,
+    "code": "AM-BESI-2100",
+    "manufacturer": "Besi",
+    "model_number": "Datacon 2100 Evo",
+    "category": "Die Bonder",
+    "specs": {
+      "placement_accuracy_um": 3.0,
+      "curing_inline": true
+    }
+  },
+  {
+    "id": 3,
+    "code": "AM-KS-ICONN",
+    "manufacturer": "Kulicke & Soffa",
+    "model_number": "IConn ProCu Plus",
+    "category": "Wire Bonder",
+    "specs": {
+      "ultrasonic_freq_khz": 120,
+      "wire_diameter_um_min": 15
+    }
+  },
+  {
+    "id": 4,
+    "code": "AM-TOWA-Y1E",
+    "manufacturer": "TOWA Corporation",
+    "model_number": "Y1e Auto Mold",
+    "category": "Transfer Mold Press",
+    "specs": {
+      "clamping_force_ton": 180,
+      "max_mold_temp_c": 185
+    }
+  },
+  {
+    "id": 5,
+    "code": "AM-NORDSON-XD7600",
+    "manufacturer": "Nordson DAGE",
+    "model_number": "XD7600NT Ruby",
+    "category": "3D X-Ray Inspection",
+    "specs": {
+      "feature_recognition_um": 0.1,
+      "tube_voltage_kv": 160
+    }
+  }
+]

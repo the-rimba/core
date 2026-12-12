@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "code": "MAT-WFR-300CMOS",
+    "name": "300mm 28nm CMOS Logic Silicon Wafer",
+    "uom": "WAFER",
+    "lot_tracked": true,
+    "shelf_life_days": 365
+  },
+  {
+    "id": 2,
+    "code": "MAT-LF-QFN64",
+    "name": "Copper Leadframe Matrix QFN-64 (8x8mm)",
+    "uom": "STRIP",
+    "lot_tracked": true,
+    "shelf_life_days": 180
+  },
+  {
+    "id": 3,
+    "code": "MAT-EPX-AG84",
+    "name": "Conductive Silver-Filled Die Attach Epoxy",
+    "uom": "GRAM",
+    "lot_tracked": true,
+    "shelf_life_days": 90
+  },
+  {
+    "id": 4,
+    "code": "MAT-WIR-CU20",
+    "name": "20um Palladium-Coated Copper Bonding Wire",
+    "uom": "METER",
+    "lot_tracked": true,
+    "shelf_life_days": 180
+  },
+  {
+    "id": 5,
+    "code": "MAT-EMC-G770",
+    "name": "Low-Stress Green Epoxy Molding Compound Pellet",
+    "uom": "KG",
+    "lot_tracked": true,
+    "shelf_life_days": 120
+  },
+  {
+    "id": 6,
+    "code": "MAT-GAS-N2FG",
+    "name": "Forming Gas (95% N2 / 5% H2) Shielding Cylinder",
+    "uom": "CYL",
+    "lot_tracked": true,
+    "shelf_life_days": 730
+  }
+]

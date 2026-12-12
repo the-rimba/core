@@ -16,6 +16,8 @@ class JobRole extends Model
         'domain',
         'anchor_type',
         'description',
+        'operations_role_id',
+        'hierarchy_scope_id',
     ];
 
     protected function casts(): array

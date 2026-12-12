@@ -10,6 +10,10 @@ class WorkInstructionScope extends Model
 {
     protected $guarded = [];
 
+    protected $casts = [
+        'is_mandatory' => 'boolean',
+    ];
+
     public function workInstruction(): BelongsTo
     {
         return $this->belongsTo(WorkInstruction::class);

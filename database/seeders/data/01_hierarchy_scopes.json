@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "code": "ENT-PCHIP",
+    "name": "PrecisionChip OSAT Holdings",
+    "level": "enterprise",
+    "parent_id": null,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "code": "SITE-BK01",
+    "name": "Batu Kawan Campus",
+    "level": "site",
+    "parent_id": 1,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "code": "AREA-WAFER",
+    "name": "Wafer Preparation & Dicing Area",
+    "level": "area",
+    "parent_id": 2,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  },
+  {
+    "id": 4,
+    "code": "AREA-ASSY",
+    "name": "Die Attach & Wire Bonding Area",
+    "level": "area",
+    "parent_id": 2,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  },
+  {
+    "id": 5,
+    "code": "AREA-MOLD",
+    "name": "Encapsulation & Molding Area",
+    "level": "area",
+    "parent_id": 2,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  },
+  {
+    "id": 6,
+    "code": "AREA-TEST",
+    "name": "Final Test & Reliability Lab",
+    "level": "area",
+    "parent_id": 2,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  },
+  {
+    "id": 7,
+    "code": "WC-WB01",
+    "name": "Gold & Copper Wire Bond Work Center 01",
+    "level": "work_center",
+    "parent_id": 4,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  },
+  {
+    "id": 8,
+    "code": "WC-FA01",
+    "name": "Failure Analysis & 3D X-Ray Lab",
+    "level": "work_center",
+    "parent_id": 6,
+    "timezone": "Asia/Kuala_Lumpur",
+    "is_active": true
+  }
+]

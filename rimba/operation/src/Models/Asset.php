@@ -16,6 +16,7 @@ class Asset extends Model
     protected $casts = [
         'status' => AssetStatus::class,
         'next_calibration_at' => 'date',
+        'commissioned_at' => 'date',
     ];
 
     public function model(): BelongsTo

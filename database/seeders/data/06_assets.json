@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "asset_tag": "AST-BK-00101",
+    "serial_number": "DSC-6362-8841",
+    "asset_model_id": 1,
+    "equipment_id": 1,
+    "hierarchy_scope_id": 3,
+    "status": "operational",
+    "commissioned_at": "2024-03-15",
+    "next_calibration_due": "2027-03-15"
+  },
+  {
+    "id": 2,
+    "asset_tag": "AST-BK-00102",
+    "serial_number": "BSI-2100-4419",
+    "asset_model_id": 2,
+    "equipment_id": 2,
+    "hierarchy_scope_id": 4,
+    "status": "operational",
+    "commissioned_at": "2024-05-20",
+    "next_calibration_due": "2027-02-01"
+  },
+  {
+    "id": 3,
+    "asset_tag": "AST-BK-00103",
+    "serial_number": "KNS-ICN-99201",
+    "asset_model_id": 3,
+    "equipment_id": 3,
+    "hierarchy_scope_id": 7,
+    "status": "operational",
+    "commissioned_at": "2024-07-10",
+    "next_calibration_due": "2027-01-20"
+  },
+  {
+    "id": 4,
+    "asset_tag": "AST-BK-00104",
+    "serial_number": "KNS-ICN-99202",
+    "asset_model_id": 3,
+    "equipment_id": 4,
+    "hierarchy_scope_id": 7,
+    "status": "maintenance",
+    "commissioned_at": "2024-07-12",
+    "next_calibration_due": "2026-12-18"
+  },
+  {
+    "id": 5,
+    "asset_tag": "AST-BK-00105",
+    "serial_number": "TWA-Y1E-3307",
+    "asset_model_id": 4,
+    "equipment_id": 5,
+    "hierarchy_scope_id": 5,
+    "status": "operational",
+    "commissioned_at": "2024-09-01",
+    "next_calibration_due": "2027-04-10"
+  },
+  {
+    "id": 6,
+    "asset_tag": "AST-BK-00106",
+    "serial_number": "NRD-7600-1104",
+    "asset_model_id": 5,
+    "equipment_id": 6,
+    "hierarchy_scope_id": 8,
+    "status": "operational",
+    "commissioned_at": "2025-01-14",
+    "next_calibration_due": "2027-01-14"
+  }
+]

@@ -12,6 +12,7 @@ class PersonQualification extends Model
 
     protected $casts = [
         'valid_until' => 'date',
+        'certified_at' => 'datetime',
     ];
 
     public function person(): BelongsTo

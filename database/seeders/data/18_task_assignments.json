@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "work_order_id": 1,
+    "process_step_id": 3,
+    "person_id": 1,
+    "asset_id": 3,
+    "work_category": "production",
+    "status": "active",
+    "assigned_at": "2026-12-11T08:15:00+08:00"
+  },
+  {
+    "id": 2,
+    "work_order_id": 1,
+    "process_step_id": 4,
+    "person_id": 4,
+    "asset_id": 5,
+    "work_category": "production",
+    "status": "scheduled",
+    "assigned_at": "2026-12-11T14:00:00+08:00"
+  },
+  {
+    "id": 3,
+    "work_order_id": 1,
+    "process_step_id": 5,
+    "person_id": 3,
+    "asset_id": 6,
+    "work_category": "quality",
+    "status": "scheduled",
+    "assigned_at": "2026-12-11T16:00:00+08:00"
+  }
+]

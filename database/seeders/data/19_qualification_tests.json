@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "code": "OQ-WB-204",
+    "title": "PCC Copper Wire Bonder Operation & Capillary Certification",
+    "description": "Validates operator mastery of SOP-WB-204, forming gas safety, and ultrasonic bond verification.",
+    "assessment_type": "multiple_choice",
+    "is_questions_shuffleable": true,
+    "is_answers_shuffleable": true,
+    "passing_score": 80,
+    "time_limit_minutes": 20,
+    "validity_days": 365,
+    "is_active": true,
+    "questions": [
+      {
+        "id": "q_wb_1",
+        "prompt": "What is the required Forming Gas (95% N2 / 5% H2) flow rate during 20um copper wire Free Air Ball (FAB) formation?",
+        "media_entry": "media://sop-wb-204-gas-gauge.png",
+        "points": 2,
+        "options": [
+          {
+            "id": "o1",
+            "label": "0.5 L/min ± 0.05 L/min",
+            "is_correct": true
+          },
+          {
+            "id": "o2",
+            "label": "1.8 L/min ± 0.20 L/min",
+            "is_correct": false
+          },
+          {
+            "id": "o3",
+            "label": "0.05 L/min (trickle purge only)",
+            "is_correct": false
+          }
+        ]
+      },
+      {
+        "id": "q_wb_2",
+        "prompt": "What is the minimum acceptable wire pull force under SPEC-WB-PULL for 20um PdCu wire?",
+        "media_entry": null,
+        "points": 2,
+        "options": [
+          {
+            "id": "o1",
+            "label": "5.0 gf",
+            "is_correct": true
+          },
+          {
+            "id": "o2",
+            "label": "2.5 gf",
+            "is_correct": false
+          },
+          {
+            "id": "o3",
+            "label": "12.0 gf",
+            "is_correct": false
+          }
+        ]
+      },
+      {
+        "id": "q_wb_3",
+        "prompt": "Which action is mandatory immediately after replacing a worn ceramic capillary on K&S IConn ProCu Plus?",
+        "media_entry": null,
+        "points": 1,
+        "options": [
+          {
+            "id": "o1",
+            "label": "Run capillary tip height calibration and perform 5-wire first-article shear/pull test",
+            "is_correct": true
+          },
+          {
+            "id": "o2",
+            "label": "Resume full lot production immediately if EFO voltage is unchanged",
+            "is_correct": false
+          },
+          {
+            "id": "o3",
+            "label": "Increase ultrasonic power by 25% for the first 10 strips",
+            "is_correct": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code": "OQ-MLD-302",
+    "title": "Transfer Molding Press & EMC Conditioning Qualification",
+    "description": "Certifies operators on SOP-MLD-302 pellet thawing, cavity temperature limits, and flash prevention.",
+    "assessment_type": "multiple_choice",
+    "is_questions_shuffleable": true,
+    "is_answers_shuffleable": true,
+    "passing_score": 80,
+    "time_limit_minutes": 15,
+    "validity_days": 365,
+    "is_active": true,
+    "questions": [
+      {
+        "id": "q_mld_1",
+        "prompt": "What is the allowable mold cavity operating temperature window per SPEC-MLD-TEMP?",
+        "media_entry": null,
+        "points": 2,
+        "options": [
+          {
+            "id": "o1",
+            "label": "172.0°C to 178.0°C",
+            "is_correct": true
+          },
+          {
+            "id": "o2",
+            "label": "150.0°C to 160.0°C",
+            "is_correct": false
+          },
+          {
+            "id": "o3",
+            "label": "195.0°C to 205.0°C",
+            "is_correct": false
+          }
+        ]
+      },
+      {
+        "id": "q_mld_2",
+        "prompt": "Why must cold-stored Epoxy Molding Compound (EMC) pellets thaw for 24 hours in sealed moisture-barrier bags before opening?",
+        "media_entry": null,
+        "points": 2,
+        "options": [
+          {
+            "id": "o1",
+            "label": "To prevent atmospheric moisture condensation on cold pellets which causes package voids and popcorn delamination",
+            "is_correct": true
+          },
+          {
+            "id": "o2",
+            "label": "To soften the pellets so they melt before entering the transfer pot",
+            "is_correct": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code": "OQ-XRAY-405",
+    "title": "3D X-Ray Non-Destructive Inspection & Radiation Safety",
+    "description": "Qualifies QA specialists on Nordson DAGE XD7600NT operation, void calculation, and interlock checks.",
+    "assessment_type": "multiple_choice",
+    "is_questions_shuffleable": true,
+    "is_answers_shuffleable": true,
+    "passing_score": 85,
+    "time_limit_minutes": 25,
+    "validity_days": 180,
+    "is_active": true,
+    "questions": [
+      {
+        "id": "q_xr_1",
+        "prompt": "What is the maximum allowable die-attach void percentage before quarantining a QFN-64 lot under SPEC-XRAY-VOID?",
+        "media_entry": "media://xray-void-reference-grid.png",
+        "points": 3,
+        "options": [
+          {
+            "id": "o1",
+            "label": "10.0% total void area",
+            "is_correct": true
+          },
+          {
+            "id": "o2",
+            "label": "25.0% total void area",
+            "is_correct": false
+          },
+          {
+            "id": "o3",
+            "label": "18.0% total void area",
+            "is_correct": false
+          }
+        ]
+      },
+      {
+        "id": "q_xr_2",
+        "prompt": "What detector tilt angle is required to inspect peripheral wire sweep on QFN corner leads?",
+        "media_entry": null,
+        "points": 2,
+        "options": [
+          {
+            "id": "o1",
+            "label": "45-degree oblique view",
+            "is_correct": true
+          },
+          {
+            "id": "o2",
+            "label": "0-degree top-down orthogonal view only",
+            "is_correct": false
+          }
+        ]
+      }
+    ]
+  }
+]

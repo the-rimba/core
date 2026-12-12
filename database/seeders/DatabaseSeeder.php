@@ -22,9 +22,10 @@ class DatabaseSeeder extends Seeder
             'password' => 'temp1234',
             'email' => 'test@example.com',
         ]);
-        $this->call(\Rimba\Operation\Database\Seeders\OperationsStarterSeeder::class);
-        $this->call(\Rimba\Operation\Database\Seeders\OperationsPermissionSeeder::class);
-        $this->call(\Rimba\Operation\Database\Seeders\OperationsJobRoleSeeder::class);
+        // $this->call(\Rimba\Operation\Database\Seeders\OperationsStarterSeeder::class);
+        // $this->call(\Rimba\Operation\Database\Seeders\OperationsPermissionSeeder::class);
+        // $this->call(\Rimba\Operation\Database\Seeders\OperationsJobRoleSeeder::class);
+        $this->call(RimbaOperationsJsonSeeder::class);
         $this->call(PanelRoleSeeder::class);
 
         }

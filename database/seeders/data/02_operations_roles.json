@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "site_operations_director",
+    "guard_name": "web",
+    "domain": "production",
+    "tier": "executive",
+    "isa95_resource": "enterprise"
+  },
+  {
+    "id": 2,
+    "name": "production_shift_supervisor",
+    "guard_name": "web",
+    "domain": "production",
+    "tier": "supervisor",
+    "isa95_resource": "work_center"
+  },
+  {
+    "id": 3,
+    "name": "senior_process_engineer",
+    "guard_name": "web",
+    "domain": "quality",
+    "tier": "engineer",
+    "isa95_resource": "area"
+  },
+  {
+    "id": 4,
+    "name": "certified_bonder_operator",
+    "guard_name": "web",
+    "domain": "production",
+    "tier": "operator",
+    "isa95_resource": "work_unit"
+  },
+  {
+    "id": 5,
+    "name": "reliability_maintenance_tech",
+    "guard_name": "web",
+    "domain": "maintenance",
+    "tier": "technician",
+    "isa95_resource": "equipment"
+  },
+  {
+    "id": 6,
+    "name": "fa_xray_inspector",
+    "guard_name": "web",
+    "domain": "quality",
+    "tier": "specialist",
+    "isa95_resource": "work_unit"
+  }
+]

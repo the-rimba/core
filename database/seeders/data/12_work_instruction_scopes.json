@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "work_instruction_id": 1,
+    "scopable_type": "Equipment",
+    "scopable_id": 1,
+    "is_mandatory": true
+  },
+  {
+    "id": 2,
+    "work_instruction_id": 2,
+    "scopable_type": "Equipment",
+    "scopable_id": 3,
+    "is_mandatory": true
+  },
+  {
+    "id": 3,
+    "work_instruction_id": 2,
+    "scopable_type": "Equipment",
+    "scopable_id": 4,
+    "is_mandatory": true
+  },
+  {
+    "id": 4,
+    "work_instruction_id": 3,
+    "scopable_type": "Equipment",
+    "scopable_id": 5,
+    "is_mandatory": true
+  },
+  {
+    "id": 5,
+    "work_instruction_id": 4,
+    "scopable_type": "Equipment",
+    "scopable_id": 6,
+    "is_mandatory": true
+  }
+]

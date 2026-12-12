@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "code": "EQ-SAW-01",
+    "name": "Wafer Dicing Saw Line 01",
+    "equipment_type": "work_unit",
+    "hierarchy_scope_id": 3,
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "code": "EQ-DA-01",
+    "name": "Epoxy Die Attach Cell 01",
+    "equipment_type": "work_unit",
+    "hierarchy_scope_id": 4,
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "code": "EQ-WB-01",
+    "name": "High-Speed Wire Bonder Station 01",
+    "equipment_type": "work_unit",
+    "hierarchy_scope_id": 7,
+    "is_active": true
+  },
+  {
+    "id": 4,
+    "code": "EQ-WB-02",
+    "name": "High-Speed Wire Bonder Station 02",
+    "equipment_type": "work_unit",
+    "hierarchy_scope_id": 7,
+    "is_active": true
+  },
+  {
+    "id": 5,
+    "code": "EQ-MLD-01",
+    "name": "Auto-Mold Press System 01",
+    "equipment_type": "work_unit",
+    "hierarchy_scope_id": 5,
+    "is_active": true
+  },
+  {
+    "id": 6,
+    "code": "EQ-XRAY-01",
+    "name": "3D X-Ray Inspection Station #01",
+    "equipment_type": "work_unit",
+    "hierarchy_scope_id": 8,
+    "is_active": true
+  }
+]

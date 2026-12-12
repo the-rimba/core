@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "code": "SEG-WAFER-SAW",
+    "name": "Wafer Backgrind & Dicing Segment",
+    "hierarchy_scope_id": 3,
+    "standard_duration_mins": 45
+  },
+  {
+    "id": 2,
+    "code": "SEG-DIE-BOND",
+    "name": "Die Attach & Snap Cure Segment",
+    "hierarchy_scope_id": 4,
+    "standard_duration_mins": 60
+  },
+  {
+    "id": 3,
+    "code": "SEG-WIRE-BOND",
+    "name": "Thermosonic Copper Wire Bond Segment",
+    "hierarchy_scope_id": 7,
+    "standard_duration_mins": 90
+  },
+  {
+    "id": 4,
+    "code": "SEG-ENCAP-MOLD",
+    "name": "Transfer Molding & PMC Segment",
+    "hierarchy_scope_id": 5,
+    "standard_duration_mins": 120
+  },
+  {
+    "id": 5,
+    "code": "SEG-XRAY-QA",
+    "name": "3D X-Ray Non-Destructive Inspection Segment",
+    "hierarchy_scope_id": 8,
+    "standard_duration_mins": 30
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "code": "PRC-QFN-ASSY-V3",
+    "name": "QFN Automotive Assembly & Encapsulation Flow",
+    "product_id": 1,
+    "version": "3.0",
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "code": "PRC-PMIC-ASSY-V2",
+    "name": "PMIC High-Density Copper Wire Assembly Flow",
+    "product_id": 2,
+    "version": "2.1",
+    "is_active": true
+  }
+]

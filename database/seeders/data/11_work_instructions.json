@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "code": "SOP-DIC-101",
+    "title": "300mm Wafer Mount & Blade Dicing Procedure",
+    "revision": "4.2",
+    "status": "approved",
+    "effective_date": "2026-01-15",
+    "summary": "Covers UV tape mounting, kerf width calibration, and deionized water cooling flow checks."
+  },
+  {
+    "id": 2,
+    "code": "SOP-WB-204",
+    "title": "PCC Copper Wire Bonding & Capillary Changeover",
+    "revision": "5.0",
+    "status": "approved",
+    "effective_date": "2026-02-01",
+    "summary": "Defines forming gas flow rate (0.5 L/min), EFO spark parameters, and capillary lifespan limits."
+  },
+  {
+    "id": 3,
+    "code": "SOP-MLD-302",
+    "title": "QFN Transfer Molding & Pellet Pre-Heat Handling",
+    "revision": "3.1",
+    "status": "approved",
+    "effective_date": "2026-01-20",
+    "summary": "Specifies EMC thawing time (24h at room temp), transfer pressure profile, and mold cleaning."
+  },
+  {
+    "id": 4,
+    "code": "SOP-XRAY-405",
+    "title": "3D X-Ray Wire Sweep & Void Inspection Standard",
+    "revision": "2.4",
+    "status": "approved",
+    "effective_date": "2026-03-01",
+    "summary": "Sets tube kV/uA limits, 45-degree oblique angle capture, and void threshold rejection criteria."
+  }
+]

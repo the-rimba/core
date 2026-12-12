@@ -12,6 +12,7 @@ class TaskAssignment extends Model
     protected $casts = [
         'dispatch_payload' => 'array',
         'dispatched_at' => 'datetime',
+        'assigned_at' => 'datetime',
     ];
 
     public function process(): BelongsTo

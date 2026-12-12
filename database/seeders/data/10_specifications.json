@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "code": "SPEC-WB-PULL",
+    "name": "Wire Bond Pull Strength Specification",
+    "parameter": "wire_pull_force",
+    "target_value": 8.5,
+    "min_value": 5.0,
+    "max_value": 15.0,
+    "unit": "gf"
+  },
+  {
+    "id": 2,
+    "code": "SPEC-WB-SHEAR",
+    "name": "Ball Bond Shear Force Specification",
+    "parameter": "ball_shear_force",
+    "target_value": 32.0,
+    "min_value": 20.0,
+    "max_value": 55.0,
+    "unit": "gf"
+  },
+  {
+    "id": 3,
+    "code": "SPEC-MLD-TEMP",
+    "name": "Transfer Mold Cavity Temperature",
+    "parameter": "mold_temp",
+    "target_value": 175.0,
+    "min_value": 172.0,
+    "max_value": 178.0,
+    "unit": "C"
+  },
+  {
+    "id": 4,
+    "code": "SPEC-XRAY-VOID",
+    "name": "Die Attach Solder/Epoxy Void Ratio",
+    "parameter": "void_area_pct",
+    "target_value": 3.0,
+    "min_value": 0.0,
+    "max_value": 10.0,
+    "unit": "%"
+  }
+]

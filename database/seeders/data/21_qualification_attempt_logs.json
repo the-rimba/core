@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "qualification_attempt_id": 1,
+    "person_id": 1,
+    "event": "launched",
+    "ip_address": "10.24.12.41",
+    "context": {
+      "test_code": "OQ-WB-204",
+      "question_count": 3
+    },
+    "logged_at": "2026-06-15T09:00:00+08:00"
+  },
+  {
+    "id": 2,
+    "qualification_attempt_id": 1,
+    "person_id": 1,
+    "event": "submitted",
+    "ip_address": "10.24.12.41",
+    "context": {
+      "answered_count": 3
+    },
+    "logged_at": "2026-06-15T09:12:40+08:00"
+  },
+  {
+    "id": 3,
+    "qualification_attempt_id": 1,
+    "person_id": 1,
+    "event": "evaluated",
+    "ip_address": "10.24.12.41",
+    "context": {
+      "earned_points": 5,
+      "total_points": 5,
+      "score": 100,
+      "passed": true
+    },
+    "logged_at": "2026-06-15T09:12:41+08:00"
+  },
+  {
+    "id": 4,
+    "qualification_attempt_id": 2,
+    "person_id": 2,
+    "event": "launched",
+    "ip_address": "10.24.12.44",
+    "context": {
+      "test_code": "OQ-WB-204",
+      "question_count": 3
+    },
+    "logged_at": "2026-12-01T10:05:00+08:00"
+  },
+  {
+    "id": 5,
+    "qualification_attempt_id": 2,
+    "person_id": 2,
+    "event": "evaluated",
+    "ip_address": "10.24.12.44",
+    "context": {
+      "earned_points": 2,
+      "total_points": 5,
+      "score": 40,
+      "passed": false
+    },
+    "logged_at": "2026-12-01T10:18:11+08:00"
+  },
+  {
+    "id": 6,
+    "qualification_attempt_id": 4,
+    "person_id": 3,
+    "event": "evaluated",
+    "ip_address": "10.24.18.10",
+    "context": {
+      "earned_points": 5,
+      "total_points": 5,
+      "score": 100,
+      "passed": true
+    },
+    "logged_at": "2026-09-10T11:34:06+08:00"
+  }
+]

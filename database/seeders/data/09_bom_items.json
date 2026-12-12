@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "product_id": 1,
+    "material_id": 1,
+    "quantity_per_unit": 0.002,
+    "uom": "WAFER",
+    "scrap_factor_pct": 1.5
+  },
+  {
+    "id": 2,
+    "product_id": 1,
+    "material_id": 2,
+    "quantity_per_unit": 0.05,
+    "uom": "STRIP",
+    "scrap_factor_pct": 1.0
+  },
+  {
+    "id": 3,
+    "product_id": 1,
+    "material_id": 3,
+    "quantity_per_unit": 0.0045,
+    "uom": "GRAM",
+    "scrap_factor_pct": 3.0
+  },
+  {
+    "id": 4,
+    "product_id": 1,
+    "material_id": 4,
+    "quantity_per_unit": 0.145,
+    "uom": "METER",
+    "scrap_factor_pct": 2.5
+  },
+  {
+    "id": 5,
+    "product_id": 1,
+    "material_id": 5,
+    "quantity_per_unit": 0.0012,
+    "uom": "KG",
+    "scrap_factor_pct": 4.0
+  },
+  {
+    "id": 6,
+    "product_id": 2,
+    "material_id": 1,
+    "quantity_per_unit": 0.0015,
+    "uom": "WAFER",
+    "scrap_factor_pct": 1.5
+  },
+  {
+    "id": 7,
+    "product_id": 2,
+    "material_id": 4,
+    "quantity_per_unit": 0.11,
+    "uom": "METER",
+    "scrap_factor_pct": 2.0
+  }
+]

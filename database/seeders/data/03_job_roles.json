@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "code": "JR-OP-WB",
+    "title": "Wire Bond Machine Operator",
+    "operations_role_id": 4,
+    "hierarchy_scope_id": 7,
+    "description": "Operates thermosonic gold/copper wire bonders and performs first-article shear/pull checks."
+  },
+  {
+    "id": 2,
+    "code": "JR-OP-MLD",
+    "title": "Transfer Molding Operator",
+    "operations_role_id": 4,
+    "hierarchy_scope_id": 5,
+    "description": "Executes epoxy molding compound (EMC) transfer molding and post-mold cure cycles."
+  },
+  {
+    "id": 3,
+    "code": "JR-QA-XRAY",
+    "title": "3D X-Ray & FA Quality Inspector",
+    "operations_role_id": 6,
+    "hierarchy_scope_id": 8,
+    "description": "Performs non-destructive 3D X-ray void inspection and wire sweep verification."
+  },
+  {
+    "id": 4,
+    "code": "JR-ENG-PROC",
+    "title": "Packaging Process Engineer",
+    "operations_role_id": 3,
+    "hierarchy_scope_id": 4,
+    "description": "Owns process recipes, DOE parameters, and SOP revisions across assembly lines."
+  },
+  {
+    "id": 5,
+    "code": "JR-MNT-EQ",
+    "title": "Equipment Maintenance Technician",
+    "operations_role_id": 5,
+    "hierarchy_scope_id": 2,
+    "description": "Performs preventive maintenance, ultrasonic transducer calibration, and breakdown recovery."
+  },
+  {
+    "id": 6,
+    "code": "JR-SUP-SHF",
+    "title": "Assembly Shift Supervisor",
+    "operations_role_id": 2,
+    "hierarchy_scope_id": 4,
+    "description": "Manages shift dispatch, WIP balance, and operator qualification compliance."
+  }
+]

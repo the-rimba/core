@@ -9,4 +9,7 @@ enum RoleTier: string
     case Engineer = 'engineer';
     case Officer = 'officer';
     case Manager = 'manager';
+    case Executive = 'executive';
+    case Supervisor = 'supervisor';
+    case Specialist = 'specialist';
 }

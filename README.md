@@ -23,7 +23,7 @@ After installing dependencies and configuring the database, run:
 
 ```bash
 php artisan migrate
-php artisan db:seed --class="Database\\Seeders\\PanelRoleSeeder"
+php artisan db:seed '--class=Database\Seeders\PanelRoleSeeder'
 php artisan make:filament-user
 php artisan app:grant-panel-access user@example.com admin
 ```
@@ -34,6 +34,20 @@ account to exactly one Person in the admin panel.
 
 The additional ISA-95 Filament plugin is not registered: its forms and
 relations still require adaptation to the manufacturing schema.
+
+### Example operations data
+
+After running migrations, the JSON example dataset can be loaded explicitly:
+
+```powershell
+php artisan db:seed '--class=Database\Seeders\RimbaOperationsJsonSeeder'
+```
+
+This updates matching records, including BOM entries on every process for a
+matching product; review the data before running it on a shared database.
+JSON IDs are resolved to database IDs. Personnel roles are inferred from job
+roles, and instruction categories from assignments (otherwise production).
+Qualification validity is determined by the expiry date.
 
 ## About Laravel
 
