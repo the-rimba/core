@@ -108,9 +108,36 @@ Ensures that personnel assigned to `JobRole`s are tested, certified, and kept up
   4. RIMBA/QUALIFICATION (Competency & Compliance Gate)
 ====================================================================================================
   [job_roles] 1 ◄──────────── * [qualification_tests] 1 ──── * [qualification_attempts]
-▲ (1)                           │                              │ (1)
-│                               ▼ (1)                          ▼ (*)
+         ▲ (1)                           │                              │ (1)
+         │                               ▼ (1)                          ▼ (*)
 [person_qualifications] * ── 1 [qualification_test_results]   [qualification_attempt_logs]
-│
-└──► [people] (person_id + job_role_id + valid_until expiry gate)
+         │
+         └──► [people] (person_id + job_role_id + valid_until expiry gate)
 ```
+---
+
+## 3. Key Cross-Package Foreign Key Bridges
+
+| Source Package & Column | Target Package & Column | Purpose |
+| :--- | :--- | :--- |
+| `org_departments.hierarchy_scope_id` | `hierarchy_scopes.id` | Maps department governance to ISA-95 physical/functional scope. |
+| `org_teams.hierarchy_scope_id` | `hierarchy_scopes.id` | Maps shift crews and support teams to ISA-95 plant areas. |
+| `org_job_position_job_role.job_role_id` | `job_roles.id` | Defines mandatory/optional competency roles required for a seat. |
+| `wf_manpower_requisitions.job_position_id` | `org_job_positions.id` | Tracks recruitment demand against budgeted `headcount_quota`. |
+| `wf_position_assignments.job_position_id` | `org_job_positions.id` | Records temporal occupancy of an organizational seat. |
+| `wf_position_assignments.work_shift_id` | `org_work_shifts.id` | Overrides the position or team's default shift for an individual. |
+| `wf_job_contracts.person_id` | `people.id` | Links legal employment contract terms to master person identity. |
+| `wf_position_assignments.person_id` | `people.id` | Links seat occupancy and derived job roles to master person identity. |
+| `wf_separation_records.person_id` | `people.id` | Triggers contract closure and releases active `JobPosition` vacancies. |
+| `qualification_tests.job_role_id` | `job_roles.id` | Associates competency assessments with specific functional job roles. |
+| `person_qualifications.person_id` & `job_role_id` | `people.id` & `job_roles.id` | Stores verified certification validity (`valid_until`) for floor gating. |
+| `task_assignments.person_id` | `people.id` | Dispatches shop-floor tasks gated by active assignment + valid qualification. |
+
+---
+
+## 4. End-to-End Lifecycle Flow
+
+1. **Blueprint (`rimba/organization`):** A `JobPosition` is defined under a `Department` and APQC `Team`, assigned a `WorkShift` and `CompanyCalendar`, and linked to required `JobRole`s.
+2. **Staffing (`rimba/workforce`):** A `ManpowerRequisition` hires a `Candidate` into a `Person` with a `JobContract`, creating a time-bounded `PositionAssignment`.
+3. **Certification (`rimba/qualification`):** Activating `PositionAssignment` fires `PositionAssignmentActivated`, resolving required `JobRole`s and triggering `QualificationTest` attempts to issue a valid `PersonQualification`.
+4. **Execution (`rimba/operation`):** `TaskAssignment` dispatches `WorkOrder` steps to `people` only when they hold an active `
